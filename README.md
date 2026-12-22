@@ -6,6 +6,14 @@ Local batch photo and video compression for Windows 11 x64. Drop files or folder
 
 **Keep copy mode enabled for important files.** Replace mode can permanently overwrite originals. Folder watching sends notifications while the app is open. Savings history starts with this dashboard build.
 
+## Screenshots
+
+| Choose files | Track compression | Review savings |
+| :---: | :---: | :---: |
+| [![Dark dashboard with a drop zone for photos or folders](docs/screenshots/dash-idle.png)](docs/screenshots/dash-idle.png) | [![Live queue compressing the third of five files](docs/screenshots/dash-running.png)](docs/screenshots/dash-running.png) | [![Light dashboard showing 45.4 KB saved and one unchanged file](docs/screenshots/dash-done.png)](docs/screenshots/dash-done.png) |
+
+Select a screenshot to view it at full size.
+
 ## Build
 
 Use Windows 11, WebView2, Visual Studio C++ Build Tools with Windows SDK, Rust stable MSVC, and Tauri CLI 2. Install FFmpeg separately for video and additional format support. JPEG and PNG tools and their licenses live in `src-tauri/tools`.
