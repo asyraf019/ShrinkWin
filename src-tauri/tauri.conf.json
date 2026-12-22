@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "ShrinkWin",
+  "version": "2.0.0",
+  "identifier": "com.asyraf.shrinkwin",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "ShrinkWin",
+        "width": 532,
+        "height": 744,
+        "minWidth": 436,
+        "minHeight": 560,
+        "resizable": true,
+        "center": true,
+        "decorations": true,
+        "dragDropEnabled": true,
+        "theme": null
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico"],
+    "resources": ["tools/*"],
+    "shortDescription": "Compress photos and videos without visible loss",
+    "longDescription": "ShrinkWin shrinks JPEG, PNG, HEIC and video files on your device with jpegli, oxipng and HEVC. Originals are never modified."
+  }
+}
